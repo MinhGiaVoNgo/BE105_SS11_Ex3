@@ -1,0 +1,5 @@
+# Created at 2026-12-29T04:05:47.012
+Boot Manifest-JAR contains absolute paths in classpath 'M:\JAVA_BACKEND\BTVN_Devops\SS11\Ex3\pharmacy-pubsub-service\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
